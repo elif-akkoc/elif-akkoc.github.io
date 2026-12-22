@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elif Akkoc</title>
+<meta name="description" content="Elif Akkoc, computer science student at San José State University working on XR, human-computer interaction and games.">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071f24);--ink:light-dark(#0b2a30,#e9f4f3);--soft:light-dark(#46636a,#a5c1c3);--line:light-dark(#c9d9da,#23474e);--sea:#0c3f49;--coral:light-dark(#c8391a,#ff8a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,88px) max(5vw,20px)}
+.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2,h3{line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px)}h3{font-size:24px}
+p{max-width:64ch}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,canvas:focus-visible{outline:3px solid #ff8a6b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sea);color:#f1faf9;padding:0 max(5vw,20px)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding:12px 0}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+nav b{margin-right:auto;font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding:28px 0 64px}
+h1{font-size:clamp(36px,5vw,52px);font-weight:600}
+.hero p{margin-top:20px;font-size:19px;color:#cfe4e4;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta a{padding:12px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:1px solid #7fa9ad}
+.cta a:first-child{background:#ff7a59;border-color:#ff7a59;color:#0b2a30}
+figure{margin:0;text-align:center}
+.view{position:relative}.lens video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}#stop{position:absolute;right:12px;bottom:12px;min-width:84px;min-height:44px;border:0;border-radius:6px;background:#0b2a30;color:#fff;font:600 16px "Familjen Grotesk",system-ui,sans-serif;cursor:pointer}#stop:focus-visible{outline:3px solid #ff8a6b;outline-offset:2px}.lens figcaption{margin-top:12px;text-align:left}
+canvas{display:block;width:100%;height:clamp(280px,32vw,380px);cursor:grab;touch-action:pan-y}
+canvas:active{cursor:grabbing}
+figcaption{font-size:15px;color:#b5d1d2}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}canvas{height:300px}.lens video{aspect-ratio:3/2}nav{gap:0 18px}nav a{font-size:16px}nav b{flex-basis:100%}}
+</style>
+<header><div class="in">
+<nav aria-label="Main"><b>Elif Akkoc</b><a href="#research">Research</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div>
+<h1>I build virtual places people can walk into together</h1>
+<p>I’m Elif Akkoc, a computer science student at San José State University. In Dr. Vuthea Chheang’s XR Intelligence Lab, I’m building NevisXR, which lets archaeologists explore endangered sites together in a headset. My team also won first place at a hackathon with <a href="#projects">Wingman A.I.</a></p>
+<div class="cta"><a href="#research">See my research</a><a href="https://github.com/elif-akkoc">GitHub</a><a href="https://www.linkedin.com/in/elif-akkoc-b366322b6">LinkedIn</a></div>
+</div>
+<figure class="lens"><div class="view"><video id="loop" src="img/hero.mp4" poster="img/hero.jpg" muted loop playsinline preload="metadata" aria-label="Recorded through a headset: a 3D model of a ruined sugar mill standing in a real room, then a purple full-body avatar gesturing beside a window"></video><button id="stop" type="button">Pause</button></div><figcaption>NevisXR, recorded through the headset</figcaption></figure>
+</div></div></header>
+
+<main>
+<style>
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:28px;padding-top:24px;border-top:2px solid var(--ink)}
+.three h4{margin:0 0 8px;font-size:19px;line-height:1.2}.study{margin-top:36px}.study+.study{margin-top:72px}
+.study>h3{font-size:clamp(26px,3vw,34px);max-width:24em}.study .people{margin-top:14px;color:var(--soft)}
+@media(max-width:640px){.three{grid-template-columns:minmax(0,1fr)}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}.two figure{text-align:left}.two img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.two figcaption{color:var(--soft);font-size:17px;margin-top:16px}.two h4{margin:0 0 6px;font-size:22px;line-height:1.2;color:var(--ink)}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}}
+.demo{margin-top:40px;text-align:left}.demo video{display:block;width:100%;aspect-ratio:16/9;background:#0b2a30;border-radius:8px}.demo figcaption{color:var(--soft);margin-top:12px}
+.role{color:var(--coral);font-weight:600;margin-bottom:8px}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research"><div class="in">
+<h2>Research</h2>
+<article class="study">
+<p class="role">Undergraduate researcher, September 2026 to present</p>
+<h3>NevisXR: visiting eroding heritage sites together, from anywhere</h3>
+<p class="people">With Dr. Vuthea Chheang (Computer Science) and Alex Apffel (Anthropology), San José State University</p>
+<div class="three">
+<div><h4>The problem</h4><p>Rising seas are wearing away historical sites on the Caribbean island of Nevis, and the archaeologists who study them often work far away.</p></div>
+<div><h4>What I do</h4><p>I developed the prototype in Unity and C# for Meta Quest, bringing in photogrammetry models and working through the VR problems on my own. It takes two forms: one to look over a site, one to step inside it.</p></div>
+<div><h4>Where it stands</h4><p>We have a working prototype that I demo to visitors, and a paper under review. We’re building it for a museum that a member of our team plans to open.</p></div>
+</div>
+<figure class="demo"><video src="img/demo.mp4" poster="img/demo.jpg" controls muted playsinline preload="none" aria-label="NevisXR demo video with on-screen captions"></video><figcaption>Watch the shared mixed reality app in use. 50 seconds, captioned, no sound.</figcaption></figure>
+<div class="two">
+<figure><img src="img/site.jpg" alt="3D reconstruction of the Hamilton sugar mill seen from above, standing in a real room"><figcaption><h4>From above, in mixed reality</h4>A model of the whole site stands in your own room. Set it low for a bird’s-eye view or raise it to study details. Teammates join from anywhere as avatars, pointing and talking.</figcaption></figure>
+<figure><img src="img/grab.jpg" alt="A long pale artifact with a catalog number, held up in front of the virtual mill"><figcaption><h4>From inside, in virtual reality</h4>You are in the site itself. Walk, jump or teleport through the Hamilton sugar mill, then grab an artifact, turn it around and hear a voice explain it.</figcaption></figure>
+</div>
+<p style="margin-top:28px">I joined through SJSU’s Undergraduate Research Opportunities Program. The project builds on earlier work by the team: <a href="https://arxiv.org/abs/2603.20560">Apffel, Tran and Chheang, “Nevis Digital Twin,” IEEE VR Workshops 2026</a>. <a href="https://sites.google.com/sjsu.edu/xri/team">Visit the XR Intelligence Lab</a>.</p>
+</article>
+<article class="study">
+<p class="role">Lead game developer and researcher, September 2026 to present</p>
+<h3>Therapy with Games: play that adapts to the person</h3>
+<p class="people">With Dr. Murat Baday, Stanford University, and a therapist</p>
+<div class="three">
+<div><h4>The problem</h4><p>Self Therapy is an existing mobile app. We want its exercises to feel like a game people enjoy, while still following the clinical steps.</p></div>
+<div><h4>What I do</h4><p>I design the game and build it in Unity, connecting AI and language model components so play can respond to each person. I map mechanics, decision trees and agent paths before I code.</p></div>
+<div><h4>Where it stands</h4><p>In development. We meet every week, and I revise the design from Dr. Baday’s and the therapist’s feedback.</p></div>
+</div>
+</article>
+</div></section>
+
+<style>
+.ask{background:#ff7a59;color:#0b2a30}
+.ask p{font-size:clamp(23px,3vw,32px);line-height:1.25;font-weight:500;max-width:32em;text-wrap:pretty}
+</style>
+<section class="band ask"><div class="in">
+<p>I want to learn how shared virtual spaces can make learning easier and more engaging, and how to keep those tools simple enough for people from any background to use.</p>
+</div></section>
+
+<style>
+.pro{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:8px 48px;padding:28px 0;border-top:1px solid var(--line)}
+.pro:first-of-type{margin-top:32px;border-top:2px solid var(--ink)}
+.pro small{display:block;font-size:15px;color:var(--soft);margin-top:8px}
+.win{display:inline-block;margin-top:12px;padding:4px 12px;border-radius:4px;background:#ff7a59;color:#0b2a30;font-weight:600;font-size:18px}
+.try{display:inline-block;margin-top:16px;padding:11px 18px;border:2px solid var(--ink);border-radius:6px;font-weight:600;text-decoration:none}.try:hover{background:var(--ink);color:var(--bg)}
+.arch{margin-top:20px;text-align:left}.arch img{display:block;width:100%;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px}.arch figcaption{color:var(--soft);margin-top:10px}
+.pro .use{color:var(--soft);margin-top:10px;font-size:16px}
+@media(max-width:640px){.pro{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects"><div class="in">
+<h2>Projects</h2>
+<article class="pro"><div><h3>Wingman A.I.</h3><strong class="win">First place, hackathon</strong><small>Team project, 2026</small><a class="try" href="https://aerogreen.neuralnetworks.me/aerogreen_demo.html">Try the live demo</a></div>
+<div><p>Private-jet terminals run on tight resources, and one cancelled booking or broken fuel truck can upset a whole shift. With a team I had just met, I helped create Wingman, an AI copilot for the duty manager. It checks parking, staff, equipment and safety rules, then proposes a new plan. A person always approves, changes or rejects it.</p>
+<p style="margin-top:14px">We were invited to present it at Aviation Career Discovery Day at San José State in November 2026, to about 200 students and aviation managers. I explained where today’s workflow breaks and how our approach fixes it.</p>
+<figure class="arch"><img src="img/wingman.png" alt="Wingman system diagram: live changes from calls, emails and crew texts reach an AI agent, whose plan passes a safety reviewer and rule checks before the duty manager approves, modifies or rejects it"><figcaption>How a change moves through Wingman, from our team’s presentation</figcaption></figure>
+<p style="margin-top:14px">The live demo is a simulation, with made-up schedules and scripted AI responses.</p>
+<p class="use">Team: Jesus Estrada, Lyly Heng, Ye Lin Khant, Eduardo Perez and me</p></div></article>
+<article class="pro"><div><h3>Unity games</h3><small>Independent, summer 2026</small><a class="try" href="https://github.com/elif-akkoc">See my code on GitHub</a></div>
+<div><p>I taught myself Unity and C# by building two small games over one summer. That is what led me to VR research.</p><p class="use">Unity, C#</p></div></article>
+<article class="pro"><div><h3>Nestcome</h3><small>Programmer and UX/UI designer, 2025</small></div>
+<div><p>Built the Python order system, front end and brand for a new online store.</p><p class="use">Python, JavaScript, HTML, UX design</p></div></article>
+<article class="pro"><div><h3>Art Museum Points App</h3><small>UX designer, 2024</small></div>
+<div><p>Interviewed users and prototyped an easier way to redeem points for museum tickets.</p><p class="use">User research, journey mapping, Figma</p></div></article>
+</div></section>
+
+<style>
+#background{background:light-dark(#dcecec,#0c3038)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px;margin-top:32px}
+.cols h3{margin-bottom:14px}
+dt{font-weight:600}dd{color:var(--soft);margin-bottom:14px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="background"><div class="in">
+<h2>Background</h2>
+<div class="cols">
+<div><h3>Education</h3><dl>
+<dt>San José State University</dt><dd>B.S. Computer Science, expected May 2028</dd>
+<dt>West Valley College and Mission College</dt><dd>A.S., Computer Science and Graphic Design, 2024 to 2026. GPA 4.0, Academic Honor Roll 2025</dd>
+<dt>Sacramento City College</dt><dd>Computer science coursework, 2025 to 2026</dd>
+<dt>Google UX Design Certificate</dt><dd>2024</dd></dl></div>
+<div><h3>Skills</h3><dl>
+<dt>XR and games</dt><dd>Unity, C#, Meta Quest, photogrammetry, spatial UI</dd>
+<dt>Programming</dt><dd>Python, C#, JavaScript, SQL, HTML and CSS, Flask, Git, data structures and algorithms</dd>
+<dt>AI</dt><dd>LLM integration, agent-based systems</dd>
+<dt>Design and research</dt><dd>Figma, Photoshop, Illustrator, user interviews, prototyping, usability testing</dd>
+<dt>Languages</dt><dd>Turkish (native), English (fluent), Spanish (limited)</dd></dl></div>
+<div><h3>Community</h3><dl>
+<dt>SJSU PATH Club</dt><dd>Treasurer and Vice President. I run the budget, help plan events and invite speakers</dd>
+<dt>BayCC</dt><dd>Mentor for high school students</dd>
+<dt>Jenny’s Store</dt><dd>Volunteer IT support and web developer, 2023 to 2024. QA testing, database upkeep and documentation</dd></dl></div>
+</div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--sea);color:#f1faf9}
+.bye{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}@media(max-width:640px){.bye{grid-template-columns:minmax(0,1fr)}}
+footer p{margin-top:16px;color:#cfe4e4}
+footer ul{list-style:none;padding:0;margin-top:24px;font-size:clamp(19px,2.6vw,26px)}
+footer li{padding:6px 0;overflow-wrap:anywhere}
+</style>
+<footer class="band" id="contact"><div class="in bye"><div>
+<h2>Let’s talk</h2>
+<p>I’m looking for summer 2027 research in XR, human-computer interaction and interactive media.</p>
+<ul><li><a href="mailto:sumeyyeelif.akkoc@sjsu.edu">sumeyyeelif.akkoc@sjsu.edu</a></li><li><a href="https://github.com/elif-akkoc">github.com/elif-akkoc</a></li><li><a href="https://www.linkedin.com/in/elif-akkoc-b366322b6">linkedin.com/in/elif-akkoc-b366322b6</a></li></ul></div>
+<figure>
+<canvas id="pot" tabindex="0" role="img" aria-label="A ruined stone sugar mill tower drawn as a cloud of points. Drag it, or use the left and right arrow keys, to turn it."></canvas>
+<figcaption>A sugar mill tower, sketched in points. Drag to turn it.</figcaption>
+</figure>
+</div></footer>
+
+<script>
+{
+const v=document.getElementById('loop'),b=document.getElementById('stop');
+const sync=()=>b.textContent=v.paused?'Play':'Pause';
+v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
+b.addEventListener('click',()=>v.paused?v.play().catch(()=>{}):v.pause());
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)v.play().catch(()=>{});
+}
+{
+// Mill tower: a tapering stone cylinder with an arched doorway, a window and a broken top
+const pts=[],TAU=2*Math.PI;
+const wrap=a=>Math.atan2(Math.sin(a),Math.cos(a));
+const arch=(a,y,at,w,bot,h)=>{const x=wrap(a-at)/w,v=(y-bot)/h;if(v<0)return 9;return v<.6?Math.abs(x):Math.hypot(x,(v-.6)/.4)};
+for(let i=0;i<=66;i++){const y=-1+i*.03,r=.56-.1*(y+1);
+  const n=Math.round(r*125);
+  for(let j=0;j<n;j++){const a=(j+(i%2)/2)/n*TAU,top=.72+.13*Math.sin(a*2+1)+.07*Math.sin(a*5)+.04*Math.sin(a*11);
+    if(y>top)continue;
+    const d=Math.min(arch(a,y,1.35,.42,-1,.72),arch(a,y,1.35,.17,.1,.3),arch(a,y,4.3,.2,0,.3));
+    if(d<1)continue;
+    pts.push([r*Math.cos(a),y,r*Math.sin(a),d<1.3||y>top-.05])}}
+for(let i=0;i<420;i++){const a=i*2.39996,r=.6+.5*Math.sqrt(i/420);pts.push([r*Math.cos(a),-1+.02*Math.sin(i),r*Math.sin(a),false])}
+const c=document.getElementById('pot'),g=c.getContext('2d');
+let rot=-.1,drag=null,W=0,H=0;
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+function draw(){
+  g.clearRect(0,0,W,H);
+  const S=Math.min(H*.43,W*.62),cx=W/2,cy=H*.49,co=Math.cos(rot),si=Math.sin(rot),tilt=.2;
+  g.strokeStyle='rgba(127,190,195,.35)';g.lineWidth=1;
+  for(let k=1;k<=4;k++){g.beginPath();g.ellipse(cx,cy+S,S*.27*k,S*.055*k,0,0,7);g.stroke()}
+  for(const [x,y,z,b] of pts){
+    const X=x*co+z*si,Z=z*co-x*si,Y=y+Z*tilt,d=(Z+.8)/1.5;
+    g.globalAlpha=Math.min(1,.12+.88*Math.max(0,d));
+    g.fillStyle=b?'#ff8a6b':'#d6f0ee';
+    const q=(1+1.5*d)*S/210;g.fillRect(cx+X*S-q/2,cy-Y*S-q/2,q,q)}
+  g.globalAlpha=1}
+const ro=new ResizeObserver(()=>{const p=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;c.width=W*p;c.height=H*p;g.setTransform(p,0,0,p,0,0);draw()});ro.observe(c);
+c.addEventListener('pointerdown',e=>{drag=e.clientX;c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(drag===null)return;rot-=(e.clientX-drag)*.01;drag=e.clientX;draw()});
+for(const n of ['pointerup','pointercancel'])c.addEventListener(n,()=>drag=null);
+c.addEventListener('keydown',e=>{const d={ArrowLeft:.15,ArrowRight:-.15}[e.key];if(d){rot+=d;e.preventDefault();draw()}});
+let seen=true;const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(c);
+(function tick(){if(seen&&drag===null&&!still.matches){rot+=.004;draw()}requestAnimationFrame(tick)})();
+}
+</script>
+</body>
+</html>
